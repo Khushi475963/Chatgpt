@@ -1,0 +1,4 @@
+hotel_name,location,rating,review_volume,sentiment_index,image_similarity_index,trust_score
+Hotel A,Delhi,4.3,124,0.81,0.74,79.66
+Hotel B,Mumbai,4.0,87,0.69,0.61,68.48
+Hotel C,Bengaluru,4.6,231,0.84,0.79,84.23
